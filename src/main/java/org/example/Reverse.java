@@ -2,7 +2,7 @@ package org.example;
 
 public class Reverse {
     public String reverse(String text) {
-        if (text==null){
+        if (text == null) {
             return "";
         }
         char[] chars = text.toCharArray();
@@ -13,9 +13,8 @@ public class Reverse {
                 left++;
             } else if (!Character.isLetter(chars[right])) {
                 right--;
-            }
-            else {
-                char tmp =chars[left];
+            } else {
+                char tmp = chars[left];
                 chars[left] = chars[right];
                 chars[right] = tmp;
                 left++;
